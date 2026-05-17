@@ -1,0 +1,65 @@
+{
+  "name": "jobsparks",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "JobSparks - A Comprehensive LinkedIn Job Finder",
+  "main": "server.js",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "nodemon backend/src/server.js",
+    "server": "nodemon backend/src/server.js",
+    "data:import": "node backend/src/seeder/index.js",
+    "data:destroy": "node backend/src/seeder/index.js -d"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mtahsinanwar42/jobsparks.git"
+  },
+  "author": "akif",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mtahsinanwar42/jobsparks/issues"
+  },
+  "homepage": "https://github.com/mtahsinanwar42/jobsparks#readme",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "bcryptjs": "^3.0.3",
+    "cheerio": "^1.2.0",
+    "colors": "^1.4.0",
+    "compromise": "^14.15.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "docgen": "^0.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.1",
+    "express-async-handler": "^1.2.0",
+    "express-fileupload": "^1.5.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "mammoth": "^1.12.0",
+    "mongoose": "^9.1.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "node-cron": "^4.2.1",
+    "node-geocoder": "^4.4.1",
+    "node-mailjet": "^6.0.11",
+    "nodemailer": "^7.0.12",
+    "pdf-parse": "^2.4.5",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "random-useragent": "^0.5.0",
+    "sequelize": "^6.37.7",
+    "slugify": "^1.6.6",
+    "xss-clean": "^0.1.4"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
